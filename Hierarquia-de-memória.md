@@ -14,3 +14,4 @@ A memória física é a memória implementada pelos circuitos integrados é nela
 
 Para isso é necessário realizar uma tradução de endereços lógicos para endereços físicos, pois assim um programa que aloca uma memória lógica possa ter de fato uma memória física alocada para si. Esse processo de tradução de endereços lógicos em endereços físicos é realizado por uma unidade de gerência de memória chamada **MMU** (Memory Management Unit).  
 
+Veja [aqui](https://github.com/gustavooquinteiro/process-escalonator/wiki/Algoritmos-de-paginação) o funcionamento de alguns algoritmos de paginação
