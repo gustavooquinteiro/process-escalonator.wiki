@@ -34,3 +34,4 @@ Em computação, preemptividade (algumas vezes preempção) é o ato de interrom
 
 > O escalonador pode reordenar a **fila de prontos**, dependendo do seu algoritmo, após a CPU executar, completa ou parcialmente, o primeiro processo da fila.  
 
+Veja [aqui](https://github.com/gustavooquinteiro/process-escalonator/wiki/Algoritmos-de-escalonamento/) o funcionamento de alguns algoritmos de escalonamento
